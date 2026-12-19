@@ -35,12 +35,12 @@ run in CI, so check them against the version you use.
 Each snippet registers `refund_order` and `get_order` unchanged. The tool's return value, the dict
 from `governed_result`, is what the model reads, so return it as it is.
 
-**LangGraph** 1.3.5 (`langgraph.prebuilt`; LangChain 1.x also has `langchain.agents.create_agent`):
+**LangChain** 1.7.0 (`langchain.agents`):
 
 ```python
-from langgraph.prebuilt import create_react_agent
+from langchain.agents import create_agent
 
-agent = create_react_agent(model, tools=[refund_order, get_order])
+agent = create_agent(model, tools=[refund_order, get_order])
 ```
 
 **OpenAI Agents SDK for Python** 0.28.0 (`openai-agents`):
